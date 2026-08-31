@@ -29,3 +29,33 @@ body {
   background: #e5e7eb;
   border-radius: 2px;
 }
+
+@keyframes marvin-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-14px) rotate(2deg); }
+}
+
+@keyframes marvin-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes marvin-orbit-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.animate-marvin-float {
+  animation: marvin-float 2.8s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+.animate-marvin-orbit {
+  animation: marvin-orbit 14s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+.animate-marvin-orbit-reverse {
+  animation: marvin-orbit-reverse 18s linear infinite;
+  transform-origin: 50% 50%;
+}

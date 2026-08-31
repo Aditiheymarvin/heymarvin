@@ -92,9 +92,17 @@ export default function LandingPage() {
               <div className="text-indigo-300 text-xs">Org Structure Prototypes</div>
             </div>
           </div>
-          <div className="flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5">
-            <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-white/80 text-xs font-medium">10 Interactive Prototypes</span>
+          <div className="flex items-center gap-3">
+            <Link
+              href="/marvin-loader"
+              className="text-indigo-300 text-xs font-medium hover:text-white transition-colors"
+            >
+              Floating Marvin →
+            </Link>
+            <div className="flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5">
+              <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="text-white/80 text-xs font-medium">10 Interactive Prototypes</span>
+            </div>
           </div>
         </div>
       </header>
